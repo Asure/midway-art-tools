@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/roms/
+/snap/
+/cfg/
+/nvram/
+*/run/
+tv/revx/run/
+tv/revx/work/
+tv/TV20U.EXE

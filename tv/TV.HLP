@@ -1,0 +1,9 @@
+G go     SPACE halt (PC,regs update when halted)
+s step (source follows PC)  L step over?
+T run to cursor?  B breakpoint?  A auto step?
+Alt+P src at PC?  Alt+G goto line  Alt+V view
+Alt+M memory      Alt+J linked structures
+Ctrl+R expression Ctrl+P PC=cursor  P patch
+F1 anim F2 freeobj F6-8 procs F9 pal F10 player
+F11/F12 planes   Alt/Ctrl+F1..12 object lists
+Shift+S source  Shift+W words   Q/Ctrl+C quit

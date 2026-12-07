@@ -1,0 +1,78 @@
+TV20 5.16 KEYS  (MAME setup)
+
+*  tried here
+?  read from TV20's code, not tried
+GX Midway's macro in GX.TVS, not tried
+
+-----------------------------------------------
+RUN / STOP
+-----------------------------------------------
+G       *  Go (run)
+SPACE   *  Halt. Any key halts except Enter
+           and Alt+L. PC and registers only
+           update while halted.
+s       *  Single step. After a halt this also
+           moves the source to the PC.
+L       ?  Step, 2nd kind (step over a call?)
+T       ?  Run to cursor line (probably)
+A       ?  Auto step, asks delay (0 = off)
+B       ?  Breakpoint at cursor (probably)
+Q       ?  Quit
+Ctrl+C  ?  Quit
+
+-----------------------------------------------
+LOOK / CHANGE
+-----------------------------------------------
+H       *  This help
+Alt+P   ?  Show source at the PC
+Alt+G   ?  Go to line number
+Alt+V   ?  View a file
+Alt+M   ?  Memory window (asks address)
+Alt+J   ?  Linked structure window (address,
+           structure, link, terminator)
+Ctrl+R  ?  Enter expression: SWAVE=1, PC=AD1
+P       ?  Patch an instruction
+
+AD1 = address of the source cursor line.
+The top line shows the instruction at the PC
+("BAD OPCODE" can show for some).
+
+-----------------------------------------------
+GX MACROS
+-----------------------------------------------
+Shift+S GX Source for longword under cursor
+Shift+W GX Words for longword under cursor
+           (in structure / memory window)
+Ctrl+P  GX Set PC to cursor line
+Ctrl+T  GX SWAVE=1 (test wave)
+Shift+E GX View GX.INC
+v       GX View GX.TVS (all macros)
+Shift+V GX View GXSTRC.TVS (structures)
+
+-----------------------------------------------
+GX FUNCTION KEYS
+-----------------------------------------------
+F1      GX Animating objects
+F2      GX Free objects
+F6      GX Active processes
+F7      GX PACTIVE process list
+F8      GX Free processes
+F9      GX Palette RAM
+F10     GX Player 1 data
+F11     GX Foreground planes
+F12     GX Background planes
+
+Shift+F6      GX Frozen processes (FREEZE)
+Shift+F7      GX PFREEZE list
+
+Alt+F1        GX Foreground objects
+Alt+F2        GX Foreground list from A8
+Alt+F3        GX Active background blocks
+Alt+F4        GX Free background links
+Alt+F9..F12   GX View display pages
+
+Ctrl+F1       GX Parts of object in A8
+Ctrl+F2..F12  GX Background planes 1..11
+
+1..9, 0       GX Supplemental lists 1..10
+                 (Midway's note says SHIFT)

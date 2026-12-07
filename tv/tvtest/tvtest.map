@@ -1,0 +1,43 @@
+*****************************************************
+TMS340 COFF Linker           Version 6.10
+*****************************************************
+Mon Dec 07 14:50:07 2026
+
+OUTPUT FILE NAME:   <tvtest.out>
+ENTRY POINT SYMBOL: "START"  address: 20100000
+
+
+MEMORY CONFIGURATION
+
+           name      origin     length     attributes     fill
+         --------   --------   ---------   ----------   --------
+         RAM        20100000   000100000      RWIX      
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+.text      0    20100000    000000a0     
+                  20100000    000000a0     tvtest.obj (.text)
+
+.data      0    20100000    00000000     UNINITIALIZED
+
+.bss       0    20100000    00000000     UNINITIALIZED
+
+
+GLOBAL SYMBOLS
+
+address  name                             address  name
+-------- ----                             -------- ----
+20100000 .bss                             20100000 .bss
+20100000 .data                            20100000 .data
+20100000 .text                            20100000 .text
+20100080 LOOP                             20100000 START
+20100000 START                            20100000 edata
+20100000 edata                            20100000 end
+20100000 end                              20100080 LOOP
+201000a0 etext                            201000a0 etext
+
+[8 symbols]

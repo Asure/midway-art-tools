@@ -1,0 +1,21 @@
+TMS340 COFF Macro Assembler Version 6.10     Mon Dec 07 14:50:02 2026
+ Copyright (c) 1985-1991  Texas Instruments Incorporated 
+
+tvtest                                                               PAGE    1
+
+       2                            .global START
+       3                            .global LOOP
+       4 00000000                   .text
+       5 00000000           START:
+       6 00000000     09e0          movi    12345678h,a0
+         00000010 12345678  
+       7 00000030     09c1          movi    0,a1
+         00000040     0000  
+       8 00000050     09f0          movi    0BEEFh,b0
+         00000060 0000beef  
+       9 00000080           LOOP:
+      10 00000080     1021          addk    1,a1
+      11 00000090     c0fe          jruc    LOOP
+      12                            .end
+
+ No Errors,  No Warnings
